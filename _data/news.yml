@@ -1,4 +1,16 @@
 - label: award
+  title: "<strong>Yuebo</strong> received the <strong>Distinguished Paper Recognition</strong> at the AgenticAI4HPC Workshop at SC 2026. Congrats!"
+  date: Nov, 2026
+
+- label: award
+  title: "<strong>Ben</strong> won <strong>2nd Place in the ACM Student Research Competition (Undergraduate) at SC 2026</strong> with \"Transit-Layer Tensor Representation for Serverless Inference\". Congrats!"
+  date: Nov, 2026
+
+- label: paper
+  title: "One paper accepted by <strong>DCC 2027</strong>"
+  date: Nov, 2026
+
+- label: award
   title: "Honored to receive an <strong>Anthropic AI for Science</strong> award ($20,000)"
   date: Nov, 2026
 
