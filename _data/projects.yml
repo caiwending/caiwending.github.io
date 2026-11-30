@@ -1,5 +1,22 @@
 # Selected Conference Publications
 
+- name: "FPTC: A Fast Parallel Transform-based Codec for Efficient Asymmetric Signal Compression"
+  date: "2027"
+  publish: DCC 2027
+  authors: Ben Mechels, Ryan Billmeyer, Alexander Chen, Shiyang Li, <strong>Caiwen Ding</strong>
+  details: "https://arxiv.org/abs/2605.01086"
+  cate:
+    - "ml_systems"
+
+- name: "FABRICA: Agentic CUDA-to-CSL Translation and Optimization for Wafer-Scale Systems"
+  date: "2026"
+  publish: AgenticAI4HPC Workshop @ SC 2026 (Distinguished Paper)
+  authors: Yuebo Luo, Eliu Huerta, Venkatram Vishwanath, <strong>Caiwen Ding</strong>, Rajeev Thakur, Le Chen
+  details: "https://arxiv.org/abs/2608.25124"
+  cate:
+    - "ml_systems"
+    - "llm_agents"
+
 - name: "CUDABeaver: Benchmarking LLM-Based Automated CUDA Debugging"
   date: "2026"
   publish: NeurIPS 2026
