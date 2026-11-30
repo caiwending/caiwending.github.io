@@ -4,6 +4,7 @@
   date: "2027"
   publish: DCC 2027
   authors: Ben Mechels, Ryan Billmeyer, Alexander Chen, Shiyang Li, <strong>Caiwen Ding</strong>
+  image: "FPTC.png"
   details: "https://arxiv.org/abs/2605.01086"
   cate:
     - "ml_systems"
@@ -12,6 +13,7 @@
   date: "2026"
   publish: AgenticAI4HPC Workshop @ SC 2026 (Distinguished Paper)
   authors: Yuebo Luo, Eliu Huerta, Venkatram Vishwanath, <strong>Caiwen Ding</strong>, Rajeev Thakur, Le Chen
+  image: "FABRICA.png"
   details: "https://arxiv.org/abs/2608.25124"
   cate:
     - "ml_systems"
