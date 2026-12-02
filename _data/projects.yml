@@ -1,5 +1,19 @@
 # Selected Conference Publications
 
+- name: "CUDAMender: Automated Agentic Performance-Aware CUDA Program Repair"
+  date: "2027"
+  publish: ICSE 2027
+  authors: Shiyang Li, Jingheng Gao, Muyun Sun, Mattia Fazzini, <strong>Caiwen Ding</strong>
+  image: "CUDAMender.png"
+  details: "/assets/pdf/CUDAMender.pdf"
+  attach:
+    - url: "https://github.com/UMN-APEX-Lab/CUDAMender"
+      icon: github
+      label: Code
+  cate:
+    - "ml_systems"
+    - "llm_agents"
+
 - name: "FPTC: A Fast Parallel Transform-based Codec for Efficient Asymmetric Signal Compression"
   date: "2027"
   publish: DCC 2027
