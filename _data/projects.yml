@@ -1,5 +1,12 @@
 # Selected Conference Publications
 
+- name: "Slipstream: Pipelined Query Processing for Retrieval-Augmented Generation over Vector Databases"
+  date: "2027"
+  publish: SIGMOD 2027
+  authors: Yichen Liu, <strong>Caiwen Ding</strong>, Chang Ge
+  cate:
+    - "ml_systems"
+
 - name: "CUDAMender: Automated Agentic Performance-Aware CUDA Program Repair"
   date: "2027"
   publish: ICSE 2027
