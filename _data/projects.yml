@@ -4,6 +4,8 @@
   date: "2027"
   publish: SIGMOD 2027
   authors: Yichen Liu, <strong>Caiwen Ding</strong>, Chang Ge
+  image: "Slipstream.png"
+  details: "/assets/pdf/Slipstream.pdf"
   cate:
     - "ml_systems"
 
