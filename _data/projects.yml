@@ -1,5 +1,37 @@
 # Selected Conference Publications
 
+- name: "Inference-Native Zeroth-Order Optimization for LLMs"
+  date: "2027"
+  publish: ICLR 2027
+  authors: Zelin Li, <strong>Caiwen Ding</strong>
+  image: "InferZO.png"
+  details: "https://arxiv.org/abs/2605.28760"
+  attach:
+    - url: "https://github.com/playeriv65/zo-vllm"
+      icon: github
+      label: Code
+  cate:
+    - "ml_systems"
+
+- name: "CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs"
+  date: "2027"
+  publish: ICLR 2027
+  authors: Shiyang Li, Zijian Zhang, Guangyan Sun, Yuebo Luo, Winson Chen, Yanzhi Wang, Mingyi Hong, <strong>Caiwen Ding</strong>
+  image: "CUDAHercules.png"
+  details: "https://arxiv.org/abs/2605.08467"
+  cate:
+    - "ml_systems"
+    - "llm_agents"
+
+- name: "Fork Where the Model Changes Its Mind: Belief-Shift Branching for Tree-Structured Reinforcement Learning"
+  date: "2027"
+  publish: ICLR 2027
+  authors: Bin Lei, Yu Li, Prafulla Kumar Choubey, Jiaxin Zhang, Becky Xiangyu Peng, Qinyuan Ye, Kartik Narayan, <strong>Caiwen Ding</strong>, Silvio Savarese, Chien-Sheng Wu
+  image: "BeliefShift.png"
+  details: "https://arxiv.org/abs/2609.11061"
+  cate:
+    - "llm_agents"
+
 - name: "Slipstream: Pipelined Query Processing for Retrieval-Augmented Generation over Vector Databases"
   date: "2027"
   publish: SIGMOD 2027
