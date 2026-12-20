@@ -41,6 +41,33 @@
   cate:
     - "ml_systems"
 
+- name: "CircuitGMoE: High-efficiency MoE Network Training for Large-scale Circuit Graph Learning"
+  date: "2027"
+  publish: DATE 2027
+  authors: Yifei Feng, Yuebo Luo, Shiyang Li, Chenkai Wu, Kaleel Mahmood, Geng Yuan, Yanzhi Wang, <strong>Caiwen Ding</strong>, Shaoyi Huang
+  image: "CircuitGMoE.png"
+  details: "/assets/pdf/CircuitGMoE.pdf"
+  cate:
+    - "ml_for_eda"
+    - "gnn"
+
+- name: "Data-Efficient Log Anomaly Detection Using Frozen LLM Features"
+  date: "2027"
+  publish: ICSE 2027
+  authors: Chunlin Gong, Kun Chen, Dongyeop Kang, <strong>Caiwen Ding</strong>, Mattia Fazzini
+  image: "DELAD.png"
+  details: "/assets/pdf/DELAD.pdf"
+  cate:
+    - "ml_systems"
+
+- name: "Multi-Agent Reconstruction of Execution Paths from Application Logs"
+  date: "2027"
+  publish: ICSE 2027
+  authors: Daisuke Fujimoto, Winson Chen, Nuo Xu, Mattia Fazzini, Hajimu Iida, Yutaro Kashiwa, <strong>Caiwen Ding</strong>
+  cate:
+    - "ml_systems"
+    - "llm_agents"
+
 - name: "CUDAMender: Automated Agentic Performance-Aware CUDA Program Repair"
   date: "2027"
   publish: ICSE 2027
@@ -107,6 +134,8 @@
   date: "2026"
   publish: SC 2026
   authors: Hao Qi, Weicong Chen, Chenghong Wang, <strong>Caiwen Ding</strong>, Xiaoyi Lu
+  image: "MPCAR.png"
+  details: "/assets/pdf/MPCAR.pdf"
   cate:
     - "privacy_ml"
     - "ml_systems"
@@ -115,7 +144,8 @@
   date: "2026"
   publish: IEEE TCAS-I 2026
   authors: Antian Wang, Weihang Tan, Zhenyu Xu, Tao Wei, <strong>Caiwen Ding</strong>, Keshab K. Parhi, Yingjie Lao
-  details: "https://dl.acm.org/doi/pdf/10.1145/3706628.3708853"
+  image: "HEDWIG.png"
+  details: "/assets/pdf/HEDWIG.pdf"
   type: journal
   cate:
     - "privacy_ml"
