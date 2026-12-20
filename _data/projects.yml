@@ -64,6 +64,8 @@
   date: "2027"
   publish: ICSE 2027
   authors: Daisuke Fujimoto, Winson Chen, Nuo Xu, Mattia Fazzini, Hajimu Iida, Yutaro Kashiwa, <strong>Caiwen Ding</strong>
+  image: "AgenTrace.png"
+  details: "/assets/pdf/AgenTrace.pdf"
   cate:
     - "ml_systems"
     - "llm_agents"
