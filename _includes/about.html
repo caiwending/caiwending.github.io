@@ -1,15 +1,12 @@
 <div class="clearfix mxn2">
     <div class="col sm-col-12 px2">
 
+
         <h3 class="mt0 mb1">About</h3>
         <p class="justify small-line-height">
-            Caiwen Ding is an Associate Professor in the
-            <a class="link about" href="https://cse.umn.edu/cs" target="_blank">Department of Computer Science &amp; Engineering</a>
-            at the <a class="link about" href="https://twin-cities.umn.edu/" target="_blank">University of Minnesota, Twin Cities</a>
-            (since Aug 2024). Previously, he was an assistant professor at the University of Connecticut.
-            He received his Ph.D. from Northeastern University (NEU), Boston in 2019,
-            supervised by <a class="link about" href="https://web.northeastern.edu/yanzhiwang/" target="_blank">Prof. Yanzhi Wang</a>.
+            Caiwen Ding is an Associate Professor in the <a class="link about" href="https://cse.umn.edu/cs" target="_blank">Department of Computer Science &amp; Engineering</a> at the <a class="link about" href="https://twin-cities.umn.edu/" target="_blank">University of Minnesota Twin Cities</a>, which he joined in August 2024. From 2019 to 2024, he was an Assistant Professor in the School of Computing at the University of Connecticut. He received his Ph.D. from Northeastern University in 2019, his M.S. from Morehead State University in 2015, and his B.E. from Guangxi University.
         </p>
+
 
         <div class="bg-light-yellow pre h5 px2 py1 border-left">
             Dr. Ding is looking for highly motivated <strong>Ph.D./Postdoc</strong> students with strong interests in
@@ -17,144 +14,12 @@
             Please email <a class="link about" href="mailto:cwen1988@gmail.com">cwen1988@gmail.com</a> with your CV and transcripts.
             <br>📄 <a class="link about" href="/assets/pdf/Postdoc_Flyer_Reference_Editable.pdf" target="_blank"><strong>Postdoc Opening Flyer (PDF)</strong></a>
         </div>
-
         <p class="justify small-line-height">
-            His research interests include <span class="vis keyword">algorithm-system co-design of ML/AI</span>;
-            <span class="ml keyword">computer architecture and heterogeneous computing</span> (FPGAs/GPUs);
-            privacy-preserving machine learning; machine learning for electronic design automation (EDA);
-            neuromorphic computing; computer vision and natural language processing.
+            His research interests span algorithm-system co-design for machine learning and artificial intelligence, privacy-preserving machine learning, and machine learning for electronic design automation (EDA).
         </p>
         <p class="justify small-line-height">
-            His work has been published in top-tier venues including
-            DAC, ICCAD, ASPLOS, ISCA, MICRO, HPCA, CCS, Oakland, SC, FPGA, MLSys, NeurIPS, ICML, ICLR, CVPR, AAAI, ACL, EMNLP, IJCAI, ICRA, and DATE.
-            He is a recipient of the <b>NSF CAREER Award</b>, <b>Amazon Research Award</b>, and <b>CISCO Research Award</b>.
-            He received the Best Paper Award at 2025 ICLAD, Outstanding Student Paper Award at 2023 HPEC,
-            Best Paper Award at 2023 AAAI DCAA workshop, and Best Paper Award Nominations at DATE 2018 and 2021.
+            His research has appeared in leading venues across systems, architecture, and AI/ML, including DAC, ICCAD, ASPLOS, ISCA, MICRO, HPCA, SC, FPGA, MLSys, NeurIPS, ICML, CVPR, ACL, EMNLP, and IJCAI. He is a recipient of the NSF CAREER Award, Amazon Research Award, and Cisco Research Award. His work has received multiple distinctions, including the Best Paper Award at the 2025 IEEE International Conference on LLM-Aided Design (ICLAD), the Best Paper Award at the 2023 AAAI DCAA workshop, the Outstanding Student Paper Award at HPEC 2023, Best Paper Award nominations at DATE 2018 and DATE 2021, and a Publicity Paper distinction at DAC 2022.
         </p>
     </div>
 </div>
 
-<!-- News -->
-<h3>News</h3>
-<div class="clearfix max-height-400 overflow-scroll">
-    <ul class="dark-gray" style="padding-left: 20px;">
-        {% for new in site.data.news %}
-        <li class="h5 header-font">[<b>{{new.date}}</b>] {{ new.title }}</li>
-        {% endfor %}
-    </ul>
-</div>
-
-
-<!-- Achievements Slideshow -->
-<h3>Selected Achievements</h3>
-<div class="slideshow">
-    <div class="slideshow-track">
-        <div class="slide active">
-            <img src="/assets/img/projects/AgenticAI4HPC_Certificate.jpg" alt="Distinguished Paper Recognition at AgenticAI4HPC 2026 Workshop at SC 2026">
-            <div class="slide-caption">Distinguished Paper Recognition — AgenticAI4HPC Workshop at SC 2026</div>
-        </div>
-        <div class="slide">
-            <img src="/assets/img/projects/LAD225.jpg" alt="Best Paper Award at ICLAD 2025">
-            <div class="slide-caption">Best Paper Award — ICLAD 2025</div>
-        </div>
-        <div class="slide">
-            <img src="/assets/img/projects/best-paper-2023.png" alt="Best Paper Award at AAAI DCAA 2023">
-            <div class="slide-caption">Best Paper Award — AAAI DCAA Workshop 2023</div>
-        </div>
-        <div class="slide">
-            <img src="/assets/img/projects/ICCAD_2022_TinyML_Certificate_accuracy.jpg" alt="First Place Winner in Accuracy, 2022 TinyML Design Contest">
-            <div class="slide-caption">First Place in Accuracy — 2022 ACM/IEEE TinyML Design Contest at ICCAD</div>
-        </div>
-        <div class="slide">
-            <img src="/assets/img/projects/ICCAD_2022_TinyML_Certificate_4th.jpg" alt="Fourth Place Winner, 2022 TinyML Design Contest">
-            <div class="slide-caption">Fourth Place Overall — 2022 ACM/IEEE TinyML Design Contest at ICCAD</div>
-        </div>
-    </div>
-    <button class="slide-btn slide-prev" onclick="slideMove(-1)"><i class="fa fa-chevron-left"></i></button>
-    <button class="slide-btn slide-next" onclick="slideMove(1)"><i class="fa fa-chevron-right"></i></button>
-    <div class="slide-dots">
-        <span class="dot active" onclick="slideTo(0)"></span>
-        <span class="dot" onclick="slideTo(1)"></span>
-        <span class="dot" onclick="slideTo(2)"></span>
-        <span class="dot" onclick="slideTo(3)"></span>
-        <span class="dot" onclick="slideTo(4)"></span>
-    </div>
-</div>
-
-<script>
-(function(){
-  var idx = 0, slides = document.querySelectorAll('.slideshow .slide'),
-      dots = document.querySelectorAll('.slideshow .dot'), timer;
-  function show(n) {
-    idx = (n + slides.length) % slides.length;
-    for (var i = 0; i < slides.length; i++) {
-      slides[i].classList.toggle('active', i === idx);
-      dots[i].classList.toggle('active', i === idx);
-    }
-  }
-  window.slideMove = function(d) { show(idx + d); resetTimer(); };
-  window.slideTo = function(n) { show(n); resetTimer(); };
-  function resetTimer() { clearInterval(timer); timer = setInterval(function(){ show(idx+1); }, 5000); }
-  resetTimer();
-})();
-</script>
-
-<!-- Research Areas -->
-<h3>Research Areas</h3>
-<div class="clearfix mxn2">
-    <div class="col md-col-4 sm-col-6 xs-col-12 px1 mb2">
-        <div class="research-card" style="background: url('/assets/img/research-ml-systems.jpg') center/cover; height: 200px;">
-            <div class="card-overlay">
-                <div class="card-title">
-                    <a href="/pages/research/?tags=ml_systems">ML/AI Systems &amp; Architecture <i class="fa fa-external-link"></i></a>
-                </div>
-                <div class="card-desc">
-                    Algorithm-hardware co-design for efficient ML systems on FPGAs, GPUs, and emerging computing platforms.
-                    Model compression, acceleration, and efficient training/inference.
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="col md-col-4 sm-col-6 xs-col-12 px1 mb2">
-        <div class="research-card" style="background: url('/assets/img/research-privacy-ml.jpg') center/cover; height: 200px;">
-            <div class="card-overlay">
-                <div class="card-title">
-                    <a href="/pages/research/?tags=privacy_ml">Privacy-Preserving ML <i class="fa fa-external-link"></i></a>
-                </div>
-                <div class="card-desc">
-                    Secure computation for deep learning, homomorphic encryption-based inference,
-                    federated learning, and differential privacy techniques.
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="col md-col-4 sm-col-6 xs-col-12 px1 mb2">
-        <div class="research-card" style="background: url('/assets/img/research-eda-llm.jpg') center/cover; height: 200px;">
-            <div class="card-overlay">
-                <div class="card-title">
-                    <a href="/pages/research/?tags=ml_for_eda">ML for EDA &amp; LLM Agents <i class="fa fa-external-link"></i></a>
-                </div>
-                <div class="card-desc">
-                    Machine learning for electronic design automation, LLM-based Verilog generation,
-                    multi-agent systems for chip design and mathematical problem solving.
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Research Sponsors & Visitor Map -->
-<div class="clearfix mxn2">
-    <div class="col sm-col-6 xs-col-12 px2">
-        <h3>Research Sponsors</h3>
-        <img src="/assets/img/sponsor.png" alt="Research Sponsors" style="max-width: 400px; width: 100%; height: auto;">
-    </div>
-    <div class="col sm-col-6 xs-col-12 px2">
-        <h3>Visitor Map</h3>
-        <div style="max-width: 400px;">
-            <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=aEta3M_bbjaJ-Z-i52YNdnWGzUGyS2MNBryE8yQfRdc&cl=ffffff&w=a"></script>
-        </div>
-    </div>
-</div>
